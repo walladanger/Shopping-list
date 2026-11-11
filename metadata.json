@@ -1,0 +1,6 @@
+{
+  "name": "SmartList",
+  "description": "Listonic-style grocery shopping list with per-ounce price comparison, BOGO sales tracking, pantry barcode scanner, and family sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
